@@ -1,0 +1,7 @@
+for windows:
+g++ *.cpp -o chess.exe -O2 -O3 -lraylib -lopengl32 -lgdi32 -lwinmm
+
+for linux:
+g++ *.cpp -o chess -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
+
+raylib needs to be installed 
